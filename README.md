@@ -1,30 +1,154 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=Vaibhav%20Patil&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Software%20Development&descAlignY=60&descSize=16" width="100%"/>
+
+### Hi there! 👋 Welcome to my GitHub Profile
+
+**Computer Science Engineering Student | AI/ML Enthusiast | Software Developer**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vaibhav708378)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav708378/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vaibhav7083_)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Vaibhav_71_)
+
 </div>
 
-###
+---
 
-<h1 align="left">Hey 👋 What's up?</h1>
+## 👨‍💻 About Me
 
-###
+I'm a Computer Science Engineering student specializing in Data Science, based in Pune, India.
 
-<h3 align="left">My name is Vaibhav Patil and I'm a Computer Science student from Pune, India.</h3>
+I'm passionate about Artificial Intelligence, Machine Learning, Data Analysis, and Software Development. I enjoy building practical applications, solving programming challenges, and continuously exploring emerging technologies.
 
-###
-# 💫 About Me:
-✨ Creating bugs since 2022<br>📚 I'm currently learning Java, OOP, Data Structures & Algorithms<br>🚀 Building projects like Bank Management System, Data Analysis Projects, and Smart Monitoring Systems<br>🎯 Goal: Become a Full-Stack Developer and contribute to open source<br>🌱 Always learning new technologies and improving my coding skills<br>🎲 Fun fact: Debugging code sometimes feels like solving a puzzle
+- 🎓 B.Tech in Computer Science Engineering (Data Science)
+- 💻 Interested in AI/ML and Software Development
+- 🌱 Currently learning Java, OOP, DSA, and Machine Learning
+- 🔭 Building AI-powered applications and software projects
+- 🎯 Focused on strengthening problem-solving and development skills
+- 🤝 Open to collaborations, internships, and open-source contributions
 
+---
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](/discord.com/invite/p7UKBQzTC) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/vaibhav7083_) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav708378) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Vaibhav_71_) 
+## 🛠️ Technical Skills
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vaibhav708378&theme=nightowl&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vaibhav708378&theme=nightowl&hide_border=true)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vaibhav708378&theme=nightowl&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+### Programming Languages
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" />
+</p>
+
+### Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
+</p>
+
+### AI / Machine Learning / Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" />
+</p>
+
+### Databases & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,vercel" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,anaconda" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. VoiceShield AI
+AI-powered voice analysis platform focused on detecting AI-generated audio, deepfakes, and potential voice scams.
+
+**Tech Stack:** Python, FastAPI, React, MongoDB, Machine Learning.
+
+[View Repository →](https://github.com/vaibhav708378/VoiceShield-AI)
+
+### 2. HireMatch AI
+An AI-powered recruitment platform designed to analyze resumes and improve candidate-job matching.
+
+**Tech Stack:** Python, React, MongoDB, Machine Learning.
+
+[View Repository →](https://github.com/vaibhav708378/HireMatch-AI)
+
+### 3. Jarvis AI Voice Assistant
+A voice-based personal assistant integrating AI features and face recognition capabilities.
+
+**Tech Stack:** Python, OpenCV, AI/ML.
+
+[View Repository →](https://github.com/vaibhav708378/Jarvis)
+
+### 4. Bank Management System
+A Java-based banking application implementing banking operations and database connectivity.
+
+**Tech Stack:** Java, SQL, MySQL.
+
+[View Repository →](https://github.com/vaibhav708378/Bank-Management-System)
+
+### 5. Fraud Detection Analysis
+A data analysis project focused on transaction data exploration, data cleaning, and fraud detection preparation.
+
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Scikit-learn.
+
+[View Repository →](https://github.com/vaibhav708378/Fraud-Detection-Analysis)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaibhav708378&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhav708378&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav708378&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/vaibhav708378/vaibhav708378/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, exploring new technologies, and collaborating on innovative projects.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaibhav708378/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vaibhav708378)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/vaibhav7083_)
+
+### 💡 Building. Learning. Innovating.
+
+<img src="https://komarev.com/ghpvc/?username=vaibhav708378&label=Profile%20Views&color=0e75b6&style=flat" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" width="100%"/>
