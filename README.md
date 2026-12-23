@@ -125,15 +125,15 @@ A data analysis project focused on transaction data exploration, data cleaning, 
 
 ---
 
-
 ## 🎮 GitHub Contribution Game
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vaibhav708378/vaibhav708378/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Graph"/>
+<img src="https://raw.githubusercontent.com/vaibhav708378/vaibhav708378/output/pacman.svg"
+     width="100%"
+     alt="Pac-Man GitHub Contribution Game"/>
 
 </div>
-
 
 ---
 
