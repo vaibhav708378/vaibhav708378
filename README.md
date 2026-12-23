@@ -115,11 +115,11 @@ A data analysis project focused on transaction data exploration, data cleaning, 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaibhav708378&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="46%" src="https://github-readme-stats.vercel.app/api?username=vaibhav708378&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhav708378&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav708378&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav708378&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
