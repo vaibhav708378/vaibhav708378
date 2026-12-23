@@ -131,7 +131,7 @@ A data analysis project focused on transaction data exploration, data cleaning, 
 
 <img src="https://raw.githubusercontent.com/vaibhav708378/vaibhav708378/output/pacman.svg"
      width="100%"
-     alt="Pac-Man GitHub Contribution Game"/>
+     alt="Pac-Man Contribution Game"/>
 
 </div>
 
