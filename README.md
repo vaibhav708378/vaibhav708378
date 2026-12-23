@@ -125,30 +125,16 @@ A data analysis project focused on transaction data exploration, data cleaning, 
 
 ---
 
-## 🐍 Contribution Activity
+
+## 🎮 GitHub Contribution Game
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vaibhav708378/vaibhav708378/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/vaibhav708378/vaibhav708378/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Graph"/>
 
 </div>
+
 
 ---
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, exploring new technologies, and collaborating on innovative projects.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaibhav708378/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vaibhav708378)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/vaibhav7083_)
-
-### 💡 Building. Learning. Innovating.
-
-<img src="https://komarev.com/ghpvc/?username=vaibhav708378&label=Profile%20Views&color=0e75b6&style=flat" />
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" width="100%"/>
